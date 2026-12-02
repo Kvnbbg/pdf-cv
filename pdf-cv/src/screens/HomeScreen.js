@@ -12,7 +12,7 @@ import {
 import * as DocumentPicker from 'expo-document-picker';
 import LottieView from 'lottie-react-native';
 import UserProfile from '../../../components/UserProfile';
-import { analyzeCv } from '../../services/cvAnalysisService';
+import { analyzeCv } from '../../../services/cvAnalysisService';
 import { useTheme } from '../../../context/ThemeContext';
 
 const INSIGHT_CARDS = [
